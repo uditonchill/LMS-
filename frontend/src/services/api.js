@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL: 'https://lms-uvcq.onrender.com/api', // Backend URL
+    baseURL: 'http://localhost:5000/api', // Backend URL
 });
 
 // Request interceptor to add the auth token to headers
